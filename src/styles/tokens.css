@@ -1,0 +1,35 @@
+:root {
+  /* SPG Operations Centralized Design Tokens */
+  --spg-primary: #20262C;
+  --spg-primary-hover: #2C343C;
+  --spg-secondary: #374151;
+  --spg-accent: #D97706;
+  --spg-accent-soft: #FEF3C7;
+  --spg-accent-text: #92400E;
+
+  --spg-bg: #F5F5F3;
+  --spg-surface: #FFFFFF;
+  --spg-surface-muted: #F9FAFB;
+  --spg-border: #D5D9DE;
+  --spg-border-strong: #B8C0C9;
+
+  --spg-text-primary: #171B20;
+  --spg-text-secondary: #64748B;
+  --spg-text-muted: #94A3B8;
+
+  --spg-success: #15803D;
+  --spg-success-bg: #DCFCE7;
+  --spg-warning: #B45309;
+  --spg-warning-bg: #FEF3C7;
+  --spg-error: #B91C1C;
+  --spg-error-bg: #FEE2E2;
+  --spg-info: #1D4ED8;
+  --spg-info-bg: #DBEAFE;
+
+  --spg-radius-sm: 4px;
+  --spg-radius-md: 6px;
+
+  --spg-font-sans: 'IBM Plex Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --spg-font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
